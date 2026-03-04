@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ovansjö Distrikt Tourguide</title>
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ovansjö Distrikt Tourguide</h1>
+        <p>Klicka på en plats för att utforska mer</p>
+    </header>
+
+    <section class="map-section">
+        <div class="map-container">
+            <img id="mapImage" src="images/ovansjo_map.jpg" 
+                alt="Karta över Ovansjö" usemap="#image-map">
+
+            <!-- Klickbara punkter -->
+            <map name="image-map">
+                <area target="" href="storvik.html" 
+                    class="map-point" coords="104,288,103,276,111,271,112,263,118,250,121,235,130,236,137,243,154,236,147,214,135,217,129,208,119,209,117,220,117,232,109,235,100,216,90,222,86,231,81,223,78,232,83,243,82,259,77,267,65,276,68,294,89,286,95,292" 
+                    title="Storvik" shape="poly">
+                </area>
+                
+                <area target="" href="gastrike-hammarby.html" 
+                    class="map-point" coords="189,376,183,364,143,376,147,386,157,395,175,396" 
+                    title="Gästrike-Hammarby" shape="poly">
+                </area>
+                
+                <area target="" href="kungsgarden.html" 
+                    class="map-point" coords="289,216,289,200,299,194,297,188,262,190,245,194,249,186,234,186,229,174,252,154,250,151,235,159,223,152,231,144,247,146,237,138,242,118,233,114,212,149,219,158,228,185,219,188,213,178,205,180,205,189,191,192,177,194,178,212,193,206,205,201,205,211,221,210,225,200,239,209,255,219,255,210,246,200,260,195,269,202,284,218" 
+                    title="Kungsgården" shape="poly">
+                </area>
+                
+                <area target="" href="ashammar.html" 
+                    class="map-point" coords="163,137,163,129,159,123,161,112,149,95,139,90,135,82,124,67,120,73,110,69,108,75,97,70,92,63,83,63,79,69,92,82,104,83,122,98,133,102,137,126,148,126,157,138" 
+                    title="Åshammar" shape="poly">
+                </area>
+                
+                <area target="" href="jaderfors.html" 
+                    class="map-point" coords="374,32,369,36,356,38,349,32,328,22,321,13,327,8,345,19" 
+                    title="Jäderfors" shape="poly">
+                </area>
+            </map>
+
+            <div class="zoom-controls">
+                <button class="zoom-btn" onclick="zoomIn()">🔍 Zooma In</button>
+                <button class="zoom-btn" onclick="zoomOut()">🔎 Zooma Ut</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <script> src=".../js/script.js"</script>
+
+</body>
+
+</html>
